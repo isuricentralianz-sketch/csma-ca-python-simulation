@@ -4,17 +4,17 @@
 
 ### In wireless communication networks, multiple devices often share the same communication channel. When several devices attempt to transmit data simultaneously, their signals may interfere with each other, resulting in packet collisions and unsuccessful transmissions.
 
-Carrier Sense Multiple Access with Collision Avoidance (CSMA/CA) is a Medium Access Control (MAC) mechanism designed to reduce the probability of such collisions.
+### Carrier Sense Multiple Access with Collision Avoidance (CSMA/CA) is a Medium Access Control (MAC) protocol designed to reduce the probability of such collisions.
 
-Before transmitting, a wireless node senses the communication channel to determine whether it is available. If the channel is busy, the node waits. If the channel is idle, it uses a random backoff period before attempting transmission.
+### Before transmitting, a wireless node senses the communication channel to determine whether it is available. If the channel is busy, the node waits. If the channel is idle, it uses a random backoff period before attempting transmission.
 
-This project implements a simplified CSMA/CA simulation using Python. The simulation models multiple wireless nodes competing for access to a shared communication channel. It demonstrates channel access, random backoff, collision detection, retransmission, and Binary Exponential Backoff (BEB).
+### This project implements a simplified CSMA/CA simulation using Python. The simulation models multiple wireless nodes competing for access to a shared communication channel. It demonstrates channel access, random backoff, collision detection, retransmission, and Binary Exponential Backoff (BEB).
 
-The main objective is to understand the behaviour of CSMA/CA and investigate how random backoff and contention window adjustment help coordinate transmissions in a shared wireless environment.
+### The main objective is to understand the behaviour of CSMA/CA and investigate how random backoff and contention window adjustment help coordinate transmissions in a shared wireless environment.
 
-2. Objectives
+## 2. Objectives
 
-The main objectives of this project are:
+### The main objectives of this project are:
 
 To understand the fundamental operation of the CSMA/CA protocol.
 
