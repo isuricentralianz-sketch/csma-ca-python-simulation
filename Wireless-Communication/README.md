@@ -1,8 +1,8 @@
-#CSMA/CA Wireless Network Simulation Using Python
+# CSMA/CA Wireless Network Simulation Using Python
 
-##1. Introduction
+## 1. Introduction
 
-###In wireless communication networks, multiple devices often share the same communication channel. When several devices attempt to transmit data simultaneously, their signals may interfere with each other, resulting in packet collisions and unsuccessful transmissions.
+### In wireless communication networks, multiple devices often share the same communication channel. When several devices attempt to transmit data simultaneously, their signals may interfere with each other, resulting in packet collisions and unsuccessful transmissions.
 
 Carrier Sense Multiple Access with Collision Avoidance (CSMA/CA) is a Medium Access Control (MAC) mechanism designed to reduce the probability of such collisions.
 
