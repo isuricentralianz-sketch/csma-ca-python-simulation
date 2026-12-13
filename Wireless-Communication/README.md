@@ -328,6 +328,10 @@ The simulation was performed with five wireless nodes, each having one packet to
 
 The following output was obtained during one execution:
 
+
+<img width="249" height="278" alt="image" src="https://github.com/user-attachments/assets/00d0b389-2550-4cb8-a746-714a6d798262" />
+
+
 Starting CSMA/CA simulation...
 
 Slot 1: Node 2 starts transmission
